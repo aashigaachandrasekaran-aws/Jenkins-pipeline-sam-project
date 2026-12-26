@@ -33,7 +33,7 @@ pipeline{
 			echo " deployment failed"
 		}
     always{
-      echo "pipeline execution completed
+      echo "pipeline execution completed"
     }
 	}
 }
